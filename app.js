@@ -235,7 +235,7 @@ const utils = {
     }
     
     // Services
-    const servicesTriggers = ["service", "offer", "what do you do", "services", "what services", "services you offer","it training"];
+    const servicesTriggers = ["service", "offer", "what do you do", "services", "what services", "services you offer"];
     if (utils.matchesTriggers(msg, servicesTriggers)) {
       return "💼 We offer a range of Training IT and Non-IT, Digital courses, Resume writing, Payroll services, Resume marketing, College connect, including custom software and staffing. For a complete overview, please visit our website: https://zero7technologies.com/services/it-training";
     }
